@@ -2,7 +2,7 @@
 <head><meta charset='utf-8'><title>Simulacion de Monte Carlo de sismos - Costa central del Peru</title></head>
 <body style='font-family:Arial'>
 <h1 align=center>Simulacion de Monte Carlo de sismos - Costa central del Peru</h1>
-<p align=center>Generado: 2026-12-16 09:00</p><hr>
+<p align=center>Generado: 2026-12-16 09:05</p><hr>
 <h2>Pruebas del generador congruencial mixto (alfa = 0.05)</h2>
 <table align=center border=1 cellspacing=0 cellpadding=7>
 <tr bgcolor=#C0C0C0><td><b>Prueba</b></td><td><b>Estadistico</b></td><td><b>Criterio</b></td><td><b>Decision</b></td></tr>
@@ -24,6 +24,8 @@
 <tr><td bgcolor=#AFEEEE>pM7</td><td bgcolor=#FFF8DC>0.000920</td></tr>
 <tr><td bgcolor=#AFEEEE>pM7Teo</td><td bgcolor=#FFF8DC>0.000984</td></tr>
 <tr><td bgcolor=#AFEEEE>AlertaMedia</td><td bgcolor=#FFF8DC>20.563330</td></tr>
+<tr><td bgcolor=#AFEEEE>AlertaMediaFuertes</td><td bgcolor=#FFF8DC>12.299544</td></tr>
+<tr><td bgcolor=#AFEEEE>pPocaAlertaFuertes</td><td bgcolor=#FFF8DC>0.401487</td></tr>
 <tr><td bgcolor=#AFEEEE>SentidosAnio</td><td bgcolor=#FFF8DC>2.671600</td></tr>
 <tr><td bgcolor=#AFEEEE>FuertesAnio</td><td bgcolor=#FFF8DC>0.107600</td></tr>
 <tr><td bgcolor=#AFEEEE>P1Anio</td><td bgcolor=#FFF8DC>0.102013</td></tr>
@@ -34,12 +36,12 @@
 <h2>Ley de los grandes numeros: convergencia de las estimaciones</h2>
 <table align=center border=1 cellspacing=0 cellpadding=7>
 <tr bgcolor=#C0C0C0><td><b>N</b></td><td><b>p(fuerte)</b></td><td><b>IC95 inf</b></td><td><b>IC95 sup</b></td><td><b>P(M>=7) sim</b></td><td><b>P(M>=7) teo</b></td><td><b>Alerta media (s)</b></td><td><b>Tiempo (s)</b></td></tr>
-<tr><td bgcolor=#AFEEEE>10</td><td bgcolor=#FFF8DC>0.000000</td><td bgcolor=#FFE4E1>0.000000</td><td bgcolor=#F0F0F0>0.000000</td><td bgcolor=#E6E6FA>0.000000</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>19.858160</td><td bgcolor=#FFF8DC>0.000079</td></tr>
-<tr><td bgcolor=#AFEEEE>100</td><td bgcolor=#FFF8DC>0.000000</td><td bgcolor=#FFE4E1>0.000000</td><td bgcolor=#F0F0F0>0.000000</td><td bgcolor=#E6E6FA>0.000000</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.241070</td><td bgcolor=#FFF8DC>0.000348</td></tr>
-<tr><td bgcolor=#AFEEEE>1000</td><td bgcolor=#FFF8DC>0.002000</td><td bgcolor=#FFE4E1>-0.000769</td><td bgcolor=#F0F0F0>0.004769</td><td bgcolor=#E6E6FA>0.000000</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.363736</td><td bgcolor=#FFF8DC>0.003503</td></tr>
-<tr><td bgcolor=#AFEEEE>10000</td><td bgcolor=#FFF8DC>0.002000</td><td bgcolor=#FFE4E1>0.001124</td><td bgcolor=#F0F0F0>0.002876</td><td bgcolor=#E6E6FA>0.000700</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.515801</td><td bgcolor=#FFF8DC>0.035123</td></tr>
-<tr><td bgcolor=#AFEEEE>100000</td><td bgcolor=#FFF8DC>0.002690</td><td bgcolor=#FFE4E1>0.002369</td><td bgcolor=#F0F0F0>0.003011</td><td bgcolor=#E6E6FA>0.000920</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.563330</td><td bgcolor=#FFF8DC>0.344744</td></tr>
-<tr><td bgcolor=#AFEEEE>1000000</td><td bgcolor=#FFF8DC>0.002710</td><td bgcolor=#FFE4E1>0.002608</td><td bgcolor=#F0F0F0>0.002812</td><td bgcolor=#E6E6FA>0.001009</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.576415</td><td bgcolor=#FFF8DC>3.583644</td></tr>
+<tr><td bgcolor=#AFEEEE>10</td><td bgcolor=#FFF8DC>0.000000</td><td bgcolor=#FFE4E1>0.000000</td><td bgcolor=#F0F0F0>0.000000</td><td bgcolor=#E6E6FA>0.000000</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>19.858160</td><td bgcolor=#FFF8DC>0.000135</td></tr>
+<tr><td bgcolor=#AFEEEE>100</td><td bgcolor=#FFF8DC>0.000000</td><td bgcolor=#FFE4E1>0.000000</td><td bgcolor=#F0F0F0>0.000000</td><td bgcolor=#E6E6FA>0.000000</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.241070</td><td bgcolor=#FFF8DC>0.000400</td></tr>
+<tr><td bgcolor=#AFEEEE>1000</td><td bgcolor=#FFF8DC>0.002000</td><td bgcolor=#FFE4E1>-0.000769</td><td bgcolor=#F0F0F0>0.004769</td><td bgcolor=#E6E6FA>0.000000</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.363736</td><td bgcolor=#FFF8DC>0.003754</td></tr>
+<tr><td bgcolor=#AFEEEE>10000</td><td bgcolor=#FFF8DC>0.002000</td><td bgcolor=#FFE4E1>0.001124</td><td bgcolor=#F0F0F0>0.002876</td><td bgcolor=#E6E6FA>0.000700</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.515801</td><td bgcolor=#FFF8DC>0.036476</td></tr>
+<tr><td bgcolor=#AFEEEE>100000</td><td bgcolor=#FFF8DC>0.002690</td><td bgcolor=#FFE4E1>0.002369</td><td bgcolor=#F0F0F0>0.003011</td><td bgcolor=#E6E6FA>0.000920</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.563330</td><td bgcolor=#FFF8DC>0.374777</td></tr>
+<tr><td bgcolor=#AFEEEE>1000000</td><td bgcolor=#FFF8DC>0.002710</td><td bgcolor=#FFE4E1>0.002608</td><td bgcolor=#F0F0F0>0.002812</td><td bgcolor=#E6E6FA>0.001009</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.576415</td><td bgcolor=#FFF8DC>3.642086</td></tr>
 </table>
 <p align=center><img src='fig_convergencia.png' width=720><br><i>Convergencia de Monte Carlo</i></p>
 <h2>Simulacion dinamica de 10000 anios (proceso de Poisson)</h2>

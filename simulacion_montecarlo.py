@@ -70,10 +70,14 @@ def MonteCarlo(N, X0=2026, Guardar=True, AlertaMin=10.0):
     PocaAlerta = 0
     Mayor7 = 0
     SumaAlerta = 0.0
+    AlertaF = 0.0
+    PocaAlertaF = 0
     for i in range(N):
         E = GenerarSismo()
         if E["I"] >= ms.UMBRAL_FUERTE:
             Fuertes += 1
+            AlertaF += E["Alerta"]
+            PocaAlertaF += E["Alerta"] < AlertaMin
         if E["I"] >= ms.UMBRAL_SENTIDO:
             Sentidos += 1
         if E["Alerta"] < AlertaMin:
@@ -90,6 +94,8 @@ def MonteCarlo(N, X0=2026, Guardar=True, AlertaMin=10.0):
          "pPocaAlerta": PocaAlerta / N,
          "pM7": Mayor7 / N, "pM7Teo": ProbMayorIgual(7.0),
          "AlertaMedia": SumaAlerta / N,
+         "AlertaMediaFuertes": AlertaF / Fuertes if Fuertes else 0.0,
+         "pPocaAlertaFuertes": PocaAlertaF / Fuertes if Fuertes else 0.0,
          "SentidosAnio": LAMBDA * Sentidos / N,
          "FuertesAnio": LAMBDA * pF,
          "P1Anio": 1 - math.exp(-LAMBDA * pF),
