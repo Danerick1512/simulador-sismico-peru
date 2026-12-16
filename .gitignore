@@ -1,0 +1,5 @@
+# Libros/PDF con derechos de autor (se mantienen solo en local)
+*.pdf
+__pycache__/
+*.pyc
+~$*
