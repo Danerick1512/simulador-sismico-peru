@@ -1,0 +1,78 @@
+<html>
+<head><meta charset='utf-8'><title>Simulacion de Monte Carlo de sismos - Costa central del Peru</title></head>
+<body style='font-family:Arial'>
+<h1 align=center>Simulacion de Monte Carlo de sismos - Costa central del Peru</h1>
+<p align=center>Generado: 2026-12-16 09:00</p><hr>
+<h2>Pruebas del generador congruencial mixto (alfa = 0.05)</h2>
+<table align=center border=1 cellspacing=0 cellpadding=7>
+<tr bgcolor=#C0C0C0><td><b>Prueba</b></td><td><b>Estadistico</b></td><td><b>Criterio</b></td><td><b>Decision</b></td></tr>
+<tr><td bgcolor=#AFEEEE>Media</td><td bgcolor=#FFF8DC>media = 0.49877</td><td bgcolor=#FFE4E1>|Z| = 0.426 <= 1.96</td><td bgcolor=#F0F0F0>NO SE RECHAZA H0</td></tr>
+<tr><td bgcolor=#AFEEEE>Varianza</td><td bgcolor=#FFF8DC>var = 0.08302 (teorica 0.08333)</td><td bgcolor=#FFE4E1>intervalo 95%</td><td bgcolor=#F0F0F0>NO SE RECHAZA H0</td></tr>
+<tr><td bgcolor=#AFEEEE>Chi-cuadrado (10 clases)</td><td bgcolor=#FFF8DC>X2 = 14.160</td><td bgcolor=#FFE4E1>critico = 16.919</td><td bgcolor=#F0F0F0>NO SE RECHAZA H0</td></tr>
+<tr><td bgcolor=#AFEEEE>Kolmogorov-Smirnov</td><td bgcolor=#FFF8DC>D = 0.00596</td><td bgcolor=#FFE4E1>critico = 0.01360</td><td bgcolor=#F0F0F0>NO SE RECHAZA H0</td></tr>
+<tr><td bgcolor=#AFEEEE>Corridas arriba/abajo</td><td bgcolor=#FFF8DC>R = 6710</td><td bgcolor=#FFE4E1>|Z| = 1.036 <= 1.96</td><td bgcolor=#F0F0F0>NO SE RECHAZA H0</td></tr>
+</table>
+<p align=center><img src='fig_generador.png' width=720><br><i>Uniformidad e independencia del generador</i></p>
+<h2>Monte Carlo con N = 100 000 sismos (semilla 2026)</h2>
+<table align=center border=1 cellspacing=0 cellpadding=7>
+<tr bgcolor=#C0C0C0><td><b>Indicador</b></td><td><b>Valor</b></td></tr>
+<tr><td bgcolor=#AFEEEE>N</td><td bgcolor=#FFF8DC>100000</td></tr>
+<tr><td bgcolor=#AFEEEE>pFuerte</td><td bgcolor=#FFF8DC>0.002690</td></tr>
+<tr><td bgcolor=#AFEEEE>icFuerte</td><td bgcolor=#FFF8DC>[0.00237, 0.00301]</td></tr>
+<tr><td bgcolor=#AFEEEE>pSentido</td><td bgcolor=#FFF8DC>0.066790</td></tr>
+<tr><td bgcolor=#AFEEEE>pPocaAlerta</td><td bgcolor=#FFF8DC>0.074590</td></tr>
+<tr><td bgcolor=#AFEEEE>pM7</td><td bgcolor=#FFF8DC>0.000920</td></tr>
+<tr><td bgcolor=#AFEEEE>pM7Teo</td><td bgcolor=#FFF8DC>0.000984</td></tr>
+<tr><td bgcolor=#AFEEEE>AlertaMedia</td><td bgcolor=#FFF8DC>20.563330</td></tr>
+<tr><td bgcolor=#AFEEEE>SentidosAnio</td><td bgcolor=#FFF8DC>2.671600</td></tr>
+<tr><td bgcolor=#AFEEEE>FuertesAnio</td><td bgcolor=#FFF8DC>0.107600</td></tr>
+<tr><td bgcolor=#AFEEEE>P1Anio</td><td bgcolor=#FFF8DC>0.102013</td></tr>
+<tr><td bgcolor=#AFEEEE>P10Anios</td><td bgcolor=#FFF8DC>0.659043</td></tr>
+</table>
+<p align=center><img src='fig_distribuciones.png' width=720><br><i>Magnitudes (escala log) y tiempo entre ondas P y S</i></p>
+<p align=center><img src='fig_mapa.png' width=720><br><i>Mapa de epicentros simulados</i></p>
+<h2>Ley de los grandes numeros: convergencia de las estimaciones</h2>
+<table align=center border=1 cellspacing=0 cellpadding=7>
+<tr bgcolor=#C0C0C0><td><b>N</b></td><td><b>p(fuerte)</b></td><td><b>IC95 inf</b></td><td><b>IC95 sup</b></td><td><b>P(M>=7) sim</b></td><td><b>P(M>=7) teo</b></td><td><b>Alerta media (s)</b></td><td><b>Tiempo (s)</b></td></tr>
+<tr><td bgcolor=#AFEEEE>10</td><td bgcolor=#FFF8DC>0.000000</td><td bgcolor=#FFE4E1>0.000000</td><td bgcolor=#F0F0F0>0.000000</td><td bgcolor=#E6E6FA>0.000000</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>19.858160</td><td bgcolor=#FFF8DC>0.000079</td></tr>
+<tr><td bgcolor=#AFEEEE>100</td><td bgcolor=#FFF8DC>0.000000</td><td bgcolor=#FFE4E1>0.000000</td><td bgcolor=#F0F0F0>0.000000</td><td bgcolor=#E6E6FA>0.000000</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.241070</td><td bgcolor=#FFF8DC>0.000348</td></tr>
+<tr><td bgcolor=#AFEEEE>1000</td><td bgcolor=#FFF8DC>0.002000</td><td bgcolor=#FFE4E1>-0.000769</td><td bgcolor=#F0F0F0>0.004769</td><td bgcolor=#E6E6FA>0.000000</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.363736</td><td bgcolor=#FFF8DC>0.003503</td></tr>
+<tr><td bgcolor=#AFEEEE>10000</td><td bgcolor=#FFF8DC>0.002000</td><td bgcolor=#FFE4E1>0.001124</td><td bgcolor=#F0F0F0>0.002876</td><td bgcolor=#E6E6FA>0.000700</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.515801</td><td bgcolor=#FFF8DC>0.035123</td></tr>
+<tr><td bgcolor=#AFEEEE>100000</td><td bgcolor=#FFF8DC>0.002690</td><td bgcolor=#FFE4E1>0.002369</td><td bgcolor=#F0F0F0>0.003011</td><td bgcolor=#E6E6FA>0.000920</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.563330</td><td bgcolor=#FFF8DC>0.344744</td></tr>
+<tr><td bgcolor=#AFEEEE>1000000</td><td bgcolor=#FFF8DC>0.002710</td><td bgcolor=#FFE4E1>0.002608</td><td bgcolor=#F0F0F0>0.002812</td><td bgcolor=#E6E6FA>0.001009</td><td bgcolor=#F5FFFA>0.000984</td><td bgcolor=#AFEEEE>20.576415</td><td bgcolor=#FFF8DC>3.583644</td></tr>
+</table>
+<p align=center><img src='fig_convergencia.png' width=720><br><i>Convergencia de Monte Carlo</i></p>
+<h2>Simulacion dinamica de 10000 anios (proceso de Poisson)</h2>
+<table align=center border=1 cellspacing=0 cellpadding=7>
+<tr bgcolor=#C0C0C0><td><b>Indicador</b></td><td><b>Valor</b></td></tr>
+<tr><td bgcolor=#AFEEEE>Media sismos/anio</td><td bgcolor=#FFF8DC>40.162100</td></tr>
+<tr><td bgcolor=#AFEEEE>Varianza sismos/anio</td><td bgcolor=#FFF8DC>40.023826</td></tr>
+<tr><td bgcolor=#AFEEEE>Chi-cuadrado Poisson</td><td bgcolor=#FFF8DC>11.499246</td></tr>
+<tr><td bgcolor=#AFEEEE>Critico (alfa 0.05)</td><td bgcolor=#FFF8DC>12.592000</td></tr>
+<tr><td bgcolor=#AFEEEE>Decision</td><td bgcolor=#FFF8DC>NO SE RECHAZA H0</td></tr>
+<tr><td bgcolor=#AFEEEE>Media sacudidas fuertes/anio</td><td bgcolor=#FFF8DC>0.104400</td></tr>
+<tr><td bgcolor=#AFEEEE>P(al menos 1 fuerte en un anio)</td><td bgcolor=#FFF8DC>0.100400</td></tr>
+</table>
+<h2>Prueba chi-cuadrado: sismos por anio vs Poisson(40)</h2>
+<table align=center border=1 cellspacing=0 cellpadding=7>
+<tr bgcolor=#C0C0C0><td><b>Desde</b></td><td><b>Hasta</b></td><td><b>Observado</b></td><td><b>Esperado</b></td></tr>
+<tr><td bgcolor=#AFEEEE>0</td><td bgcolor=#FFF8DC>30</td><td bgcolor=#FFE4E1>591</td><td bgcolor=#F0F0F0>616.941531</td></tr>
+<tr><td bgcolor=#AFEEEE>31</td><td bgcolor=#FFF8DC>34</td><td bgcolor=#FFE4E1>1230</td><td bgcolor=#F0F0F0>1321.813858</td></tr>
+<tr><td bgcolor=#AFEEEE>35</td><td bgcolor=#FFF8DC>38</td><td bgcolor=#FFE4E1>2268</td><td bgcolor=#F0F0F0>2221.485606</td></tr>
+<tr><td bgcolor=#AFEEEE>39</td><td bgcolor=#FFF8DC>42</td><td bgcolor=#FFE4E1>2474</td><td bgcolor=#F0F0F0>2457.932016</td></tr>
+<tr><td bgcolor=#AFEEEE>43</td><td bgcolor=#FFF8DC>46</td><td bgcolor=#FFE4E1>1869</td><td bgcolor=#F0F0F0>1860.633449</td></tr>
+<tr><td bgcolor=#AFEEEE>47</td><td bgcolor=#FFF8DC>50</td><td bgcolor=#FFE4E1>1003</td><td bgcolor=#F0F0F0>994.913049</td></tr>
+<tr><td bgcolor=#AFEEEE>51</td><td bgcolor=#FFF8DC>1000000</td><td bgcolor=#FFE4E1>565</td><td bgcolor=#F0F0F0>526.280491</td></tr>
+</table>
+<p align=center><img src='fig_anual.png' width=720><br><i>Resultados de la simulacion anual</i></p>
+<h2>Analisis de sensibilidad al valor b (N = 100 000)</h2>
+<table align=center border=1 cellspacing=0 cellpadding=7>
+<tr bgcolor=#C0C0C0><td><b>b</b></td><td><b>p(sentido)</b></td><td><b>p(fuerte)</b></td><td><b>Fuertes/anio</b></td><td><b>P(>=1 fuerte en 10 anios)</b></td></tr>
+<tr><td bgcolor=#AFEEEE>0.800000</td><td bgcolor=#FFF8DC>0.102260</td><td bgcolor=#FFE4E1>0.007810</td><td bgcolor=#F0F0F0>0.312400</td><td bgcolor=#E6E6FA>0.956019</td></tr>
+<tr><td bgcolor=#AFEEEE>0.900000</td><td bgcolor=#FFF8DC>0.081960</td><td bgcolor=#FFE4E1>0.004560</td><td bgcolor=#F0F0F0>0.182400</td><td bgcolor=#E6E6FA>0.838621</td></tr>
+<tr><td bgcolor=#AFEEEE>1.000000</td><td bgcolor=#FFF8DC>0.066790</td><td bgcolor=#FFE4E1>0.002690</td><td bgcolor=#F0F0F0>0.107600</td><td bgcolor=#E6E6FA>0.659043</td></tr>
+<tr><td bgcolor=#AFEEEE>1.100000</td><td bgcolor=#FFF8DC>0.054540</td><td bgcolor=#FFE4E1>0.001590</td><td bgcolor=#F0F0F0>0.063600</td><td bgcolor=#E6E6FA>0.470594</td></tr>
+<tr><td bgcolor=#AFEEEE>1.200000</td><td bgcolor=#FFF8DC>0.045150</td><td bgcolor=#FFE4E1>0.001020</td><td bgcolor=#F0F0F0>0.040800</td><td bgcolor=#E6E6FA>0.335021</td></tr>
+</table>
+</body>
+</html>
